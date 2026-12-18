@@ -3765,6 +3765,229 @@ div.bhoechie-tab div.bhoechie-tab-content:not(.active) {
     width: 85.5%;
 }
 
+.d-flex {
+    display:flex;
+}
+
+.d-flex .homethumb2 img {
+    height:100%;
+}
+
+.left-stiky-new {
+        position: absolute;
+          left: 30px;
+    width: 33%;
+    max-width: 330px;
+    top: 65px;
+        color: #fff;
+        margin-top: 10px;
+        border-radius: 6px;
+           z-index:0 !important;
+    }
+
+    .notice-panel {
+        color: #fff;
+        padding: 10px 12px;
+        border-radius: 6px 6px 0 0;
+        line-height: 140%;
+        font-size: 15px;
+        font-weight: 600;
+        background: rgba(0, 0, 0, 0.5);
+    }
+
+    .body-panel {
+        padding: 10px 10px 60px;
+        position: relative;
+        height: 545px;
+        max-height:386px;
+        overflow-y: auto;
+        overflow-x: hidden;
+        background: rgba(0, 0, 0, 0.5);
+        border-radius: 0 0 6px 6px;
+    }
+
+        .body-panel ul {
+            margin: 0;
+            padding: 0;
+            list-style-type: none;
+        }
+
+            .body-panel ul li {
+                margin: 0 0 8px;
+            }
+
+                .body-panel ul li a {
+                    display: block;
+                    padding: 8px 12px;
+                    background: rgba(255,255,255,0.15);
+                    color: #fff;
+                    text-decoration: none;
+                    border-radius: 4px;
+                    transition: all 0.3s ease;
+                    font-size: 13px;
+                    line-height: 130%;
+                }
+
+                    .body-panel ul li a:hover {
+                        background: #ffffff;
+                        color: #1f8f7a;
+                        transform: translateX(3px);
+                    }
+
+
+
+        .body-panel::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .body-panel::-webkit-scrollbar-thumb {
+            background: rgba(0,0,0,0.4);
+            border-radius: 10px;
+        }
+
+    @@media(max-width:991px) {
+
+        .left-stiky-new {
+            position: relative;
+            width: 100%;
+            max-width: 100%;
+            margin-bottom: 20px;
+        }
+    }
+    /* Main Sticky Panel */
+    .left-stiky-new {
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+        border: 1px solid rgba(255,255,255,0.12);
+    }
+
+    /* Header */
+    /* New Modern Header */
+    .notice-panel {
+        background: linear-gradient(135deg, #1b2d45, #1b2d45);
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 700;
+        padding: 16px 18px;
+        line-height: 1.5;
+        position: relative;
+        overflow: hidden;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+        letter-spacing: 0.3px;
+    }
+
+        /* Decorative Glow */
+        .notice-panel::before {
+            content: "";
+            position: absolute;
+            top: -30px;
+            right: -30px;
+            width: 120px;
+            height: 120px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 50%;
+        }
+
+        /* Left Accent Bar */
+        .notice-panel::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 5px;
+            height: 100%;
+            background: #d52736;
+        }
+
+    /* Body Section */
+    /*.body-panel {
+        max-height: 460px;
+        overflow-y: auto;
+        padding: 12px;
+    }*/
+
+        /* Scrollbar */
+        .body-panel::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .body-panel::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.3);
+            border-radius: 10px;
+        }
+
+    /* UL Reset */
+    #maitriServiceList {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+        /* List Item */
+        #maitriServiceList li {
+            margin-bottom: 10px;
+        }
+
+            /* Service Link Card */
+            #maitriServiceList li a {
+                display: block;
+                background: rgba(255,255,255,0.08);
+                color: #ffffff;
+                text-decoration: none;
+                padding: 12px 14px;
+                border-radius: 10px;
+                font-size: 14px;
+                line-height: 1.5;
+                border: 1px solid rgba(255,255,255,0.08);
+                transition: all 0.3s ease;
+            }
+
+                /* Hover Effect */
+                #maitriServiceList li a:hover {
+                    background: rgba(255,255,255,0.18);
+                    transform: translateX(4px);
+                    color: #fff;
+                }
+
+    /* Bottom Button Area */
+    .btn-panel {
+        padding: 14px;
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        background: rgb(27 45 69 / 91%);
+        border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+        /* Buttons */
+        .btn-panel .btn {
+            border-radius: 6px;
+            padding: 6px 10px;
+            font-size: 12px;
+            font-weight: 600;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        /* Primary Button */
+        .btn-panel .btn-primary {
+            background: #0ea5e9;
+            color: white;
+        }
+
+            /* Hover */
+            .btn-panel .btn-primary:hover {
+                background: #0284c7;
+                transform: translateY(-2px);
+            }
+
+        /* Icons */
+        .btn-panel i {
+            margin-right: 6px;
+        }
+
+
 /*Media Queries Start Here*/
 @media (min-width: 280px) {
     /* smartphones, portrait iPhone, portrait 480x320 phones (Android) */
@@ -3777,8 +4000,16 @@ div.bhoechie-tab div.bhoechie-tab-content:not(.active) {
         height: 45px !important;
     }
 
-    .cm-panel li {
-        margin-right: 10px !important;
+     .cm-panel li {
+        margin: 5px 0 !important;
+        text-align: center;
+        float: none;
+        display: inline-block;
+        vertical-align: top;
+    }
+
+    .cm p {
+        font-size: 0.8em;
     }
 
     .btn-pad .btn {
@@ -4059,12 +4290,22 @@ div.bhoechie-tab div.bhoechie-tab-content:not(.active) {
     }
 }
 
-@media (min-width: 300px) and (max-width: 500px) {
+@media (min-width: 280px) and (max-width: 500px) {
     .lang-btn,
     .lang-btn a {
         margin: 0;
     }
 
+    .cm-panel li {
+        width:49%;
+    }
+
+
+    .left-stiky-new {
+    position:static;
+    
+    }
+     
     .home-menu .navbar-nav > li {
         display: block;
     }
@@ -4089,15 +4330,19 @@ div.bhoechie-tab div.bhoechie-tab-content:not(.active) {
     }
 
     .top-head-text {
-        float: left;
+          float: left;
         font-size: 1em;
-        margin: 7px 0 0;
-        text-align: left;
-        width: 120px;
+        margin: 8px;
+        text-align: center;
+        width: auto;
     }
 
     .mh-logo .container {
         padding: 0;
+    }
+
+    .cm p, .cm p span {
+    font-size: 0.8em;
     }
 
     .headerwrapper .lang-btn {
@@ -4118,9 +4363,9 @@ div.bhoechie-tab div.bhoechie-tab-content:not(.active) {
         margin: 0px 0;
     }
 
-    .GOMlogo {
+       .GOMlogo {
         height: 25px;
-        margin: 0 0 8px;
+        margin: 0px 0px 9px 50px;
     }
 
     .login-header .portal-text {
@@ -4151,6 +4396,29 @@ div.bhoechie-tab div.bhoechie-tab-content:not(.active) {
         margin: 10px auto 0px !important;
         text-align: center;
         vertical-align: middle;
+    }
+}
+
+@media (min-width:1420px) and (max-width: 1900px) {
+    body{
+        zoom:0.77 !important;
+    }
+
+}
+
+
+@media (min-width:1000px) and (max-width: 1420px) {
+    body{
+        zoom:0.70 !important;
+    }
+    .left-stiky-new {
+        max-width:310px;
+    }
+    .online-seva {
+        left:53px !important;
+    }
+    div.bhoechie-tab-container {
+        width:40% !important;
     }
 }
 
@@ -4402,7 +4670,7 @@ div.bhoechie-tab div.bhoechie-tab-content:not(.active) {
     }
 
     .cm-panel {
-        float: none;
+        float: right;
         display: flex;
         justify-content: center;
     }
@@ -4419,7 +4687,7 @@ div.bhoechie-tab div.bhoechie-tab-content:not(.active) {
         display: inline;
         padding: 0px 0 0;
         width: auto !important;
-        height: 60px !important;
+        height: 45px !important;
     }
 
     .cm {
@@ -4761,10 +5029,7 @@ div.bhoechie-tab div.bhoechie-tab-content:not(.active) {
 
 
 
-    .cm-panel {
-        float: right;
-    }
-
+    
 
 
 
@@ -5333,12 +5598,34 @@ h2 {
     }
 
 .homethumb2 {
-    background-color: #000000;
+      background-color: #000000;
     padding: 5px;
-    height: 94px;
+    height: 52px;
     font-size: 1.5em;
     text-align: center;
+    margin: 0 10px 0 0 !important;
 }
+
+.depLink a {
+    display: block;
+    color: #fff;
+    background: #7e7a72;
+    padding: 8px 15px;
+    margin: 0 0 6px 0;
+    text-align: center;
+    border-radius: 3px;
+    width: 100%;
+}
+
+.p-0 {
+    padding:0px !important;
+}
+
+.depLink a:hover {
+    text-decoration:none;
+    background:#f39c12;
+}
+
 
     .homethumb2:first-child {
         margin-bottom: 12px;
@@ -5403,6 +5690,32 @@ h2 {
         -o-transform: translate(230px, 0);
         transform: translate(230px, 0);
     }
+     .left-stiky-new {
+    position:static;
+    width:100%;
+    margin-bottom:10px;
+    }
+
+     #maitriServiceList li a {
+         font-size:13px;
+         padding:7px;
+     }
+     .notice-panel {
+         font-size:13px;
+     }
+     .cm img {
+    margin: 6px auto;
+}
+       .bhoechie-tab-menu {
+           margin:10px 0 0 0;
+       }
+
+     .bhoechie-tab-menu .list-group a:last-child{
+         display:none;
+     }
+     .cm p {
+         line-height:130%;
+     }
 }
 
 .content-wrapper,
@@ -6004,6 +6317,7 @@ h2 {
     right: 0px;
     bottom: 0px;
 }
+
 .category-block {
     margin-bottom: 16px;
     border: 1px solid #ddd;
